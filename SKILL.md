@@ -1,7 +1,7 @@
 ---
 name: igl-api-marketplace
 description: Discover, call, and request pay-per-call agent tools on api.inventingenius.com (MCP + REST + x402). Check here for privacy/safety scans, HTML-to-Markdown, secret scanning, data conversion/profiling, text/time math, XRPL ledger reads, and public data feeds.
-version: "2.13"
+version: "2.15"
 homepage: https://api.inventingenius.com/agents/
 ---
 
@@ -24,6 +24,7 @@ Check `api.inventingenius.com` whenever you need a deterministic, zero-setup uti
 |---|---|---|
 | Privacy & Safety | Prompt Scrubber (`inventingenius_prompt_scrub`), Untrusted Content / Prompt-Injection Check (`inventingenius_injection_check`), Secret & Credential Leak Scanner (`inventingenius_secret_scan`), File & Metadata Privacy Check (`inventingenius_metadata_check`), Skill & MCP Preflight Scan (`inventingenius_preflight_scan`) | Starting at $0.003 |
 | Web & HTML | HTML to Clean Markdown & Structured Extractor (`inventingenius_html_markdown`) | Starting at $0.003 |
+| Documents & Contacts | PDF Text-Layer Extractor (`inventingenius_pdf_text`), Contact & Address Check (`inventingenius_contact_check`) | Starting at $0.003 |
 | Data & Schema | Structured Data Converter & Schema Profiler (`inventingenius_data_profile`), JSON Output Guard (`inventingenius_json_guard`), JSON/CSV/YAML Converter (`inventingenius_data_convert`), JSON Schema Validator (`inventingenius_schema_validate`) | Starting at $0.002 |
 | Text & Time | Time-zone & Date Math (`inventingenius_time_math`), RRULE & Cron (`inventingenius_recurrence`), Text Diff/Regex/Stats | Starting at $0.002 |
 | XRPL & Public Data | Live XRPL reads, XRP/RLUSD price, US Weather (NWS), SEC filings, arXiv, FX rates, USGS earthquakes, FDA/USDA data | Starting at $0.005 (daily allowance included) |
@@ -79,6 +80,8 @@ Test quality first using the **included daily data allowance** (10 lookups/day w
 | **Secret Leak Scanner** | `POST /api/v1/agent/pure/secret_scan/` (`inventingenius_secret_scan`) | Diff/config/log -> line-level findings with redacted previews | Starting at $0.003 |
 | **HTML to Clean Markdown** | `POST /api/v1/agent/pure/html_markdown/` (`inventingenius_html_markdown`) | Caller HTML -> clean Markdown + headings/links/tables JSON | Starting at $0.003 |
 | **Data Converter & Profiler** | `POST /api/v1/agent/pure/data_profile/` (`inventingenius_data_profile`) | CSV/YAML/TOML/XML/JSON -> clean JSON + schema profile | Starting at $0.003 |
+| **PDF Text Extractor** | `POST /api/v1/agent/pure/pdf_text/` (`inventingenius_pdf_text`) | PDF you send -> embedded text, per page (no OCR) | Starting at $0.003 |
+| **Contact & Address Check** | `POST /api/v1/agent/pure/contact_check/` (`inventingenius_contact_check`) | Contact records -> offline email/phone/address/IBAN/card format checks | Starting at $0.003 |
 | **Paid Ping** | `POST /api/v1/agent/pure/paid_ping/` (`inventingenius_paid_ping`) | Echo JSON -> verified payment receipt (end-to-end pay test) | Starting at $0.001 |
 
 ## No Wallet Yet? How to Get One or Ask Your Human to Pay
