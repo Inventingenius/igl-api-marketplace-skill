@@ -3,8 +3,12 @@
   "name": "com.inventingenius/api",
   "title": "Inventing Genius API Hub",
   "description": "Agent tools: discovery, feature requests, secret scan, HTML to Markdown, prompt safety.",
-  "version": "2.15.0",
+  "version": "2.15.1",
   "websiteUrl": "https://api.inventingenius.com/agents/",
+  "repository": {
+    "url": "https://github.com/Inventingenius/igl-api-marketplace-skill",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
